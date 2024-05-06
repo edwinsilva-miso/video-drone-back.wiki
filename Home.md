@@ -26,4 +26,5 @@ Release de los artefactos con los ajustes realizados [RELEASE_1.0.3](https://git
 
 [Plan de Pruebas de Capacidad.pdf TODOO]()
 
-[Documento de arquitectura]()
+[E3-G17-Arquitectura de la aplicación.pdf](https://github.com/edwinsilva-miso/video-drone-back/files/15215610/E3-G17-Arquitectura.de.la.aplicacion.pdf)
+
