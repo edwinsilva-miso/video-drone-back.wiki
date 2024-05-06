@@ -24,7 +24,7 @@ Release de los artefactos con los ajustes realizados [RELEASE_1.0.3](https://git
 
 [Demo Entrega 3 - Sistema de Conversión Cloud - Escalabilidad en la Capa Web](https://youtu.be/GbDWoLyJ0JU)
 
-[Plan de Pruebas de Capacidad.pdf TODOO]()
+[E3-Análisis de capacidad.pdf](https://github.com/edwinsilva-miso/video-drone-back/files/15216036/E3-Analisis.de.capacidad.pdf)
 
 [E3-G17-Arquitectura de la aplicación.pdf](https://github.com/edwinsilva-miso/video-drone-back/files/15215610/E3-G17-Arquitectura.de.la.aplicacion.pdf)
 
