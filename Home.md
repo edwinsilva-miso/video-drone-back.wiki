@@ -6,6 +6,24 @@
 
 # Entrega 3
 
+En la presente entrega se trabajaron los conceptos de escalabilidad en la nube, herramientas usadas en una nube pública y balanceadores de carga.
+
+## Modelo de componentes
+
+![video_drone_diagrams-components-model](https://github.com/edwinsilva-miso/video-drone-back/assets/142602650/68692d97-3097-4f97-bc26-6dda9dc9223e)
+
+## Modelo de despliegue cloud
+
+![video_drone_diagrams-deploy-model drawio](https://github.com/edwinsilva-miso/video-drone-back/assets/142602650/da56ced2-bd34-4a65-be1d-8994df3dd8a2)
+
+_Más detalles que soportan las decisiones de arquitectura de los modelos presentes, en los anexos del documento de arquitectura_
+
+## Anexos
+
+Release de los artefactos con los ajustes realizados [RELEASE_1.0.3](https://github.com/edwinsilva-miso/video-drone-back/releases/tag/RELEASE_1.0.3)
+
 [Demo Entrega 3 - Sistema de Conversión Cloud - Escalabilidad en la Capa Web](https://youtu.be/GbDWoLyJ0JU)
 
 [Plan de Pruebas de Capacidad.pdf TODOO]()
+
+[Documento de arquitectura]()
