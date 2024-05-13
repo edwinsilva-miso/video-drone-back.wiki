@@ -28,3 +28,19 @@ Release de los artefactos con los ajustes realizados [RELEASE_1.0.3](https://git
 
 [E3-G17-Arquitectura de la aplicación.pdf](https://github.com/edwinsilva-miso/video-drone-back/files/15215610/E3-G17-Arquitectura.de.la.aplicacion.pdf)
 
+# Entrega 4
+
+En esta entrega se migra de RabbitMQ a GCP pub/sub y un modelo de publicador/subscriptor.
+
+[Demo Entrega 4 - Sistema de Conversión Cloud - Escalabilidad en el Backend](https://youtu.be/yRaGjijHQNU)
+
+
+
+
+
+
+
+
+
+
+
