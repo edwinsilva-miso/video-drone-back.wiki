@@ -50,6 +50,9 @@ Release de los artefactos con los ajustes realizados [RELEASE_1.0.4](https://git
 
 [E4-G17-Arquitectura de la aplicación.pdf](https://github.com/edwinsilva-miso/video-drone-back/files/15288781/E4-G17-Arquitectura.de.la.aplicacion.pdf)
 
+[E4-Análisis de capacidad.pdf](https://github.com/edwinsilva-miso/video-drone-back/files/15289654/E4-Analisis.de.capacidad.pdf)
+
+
 
 
 
