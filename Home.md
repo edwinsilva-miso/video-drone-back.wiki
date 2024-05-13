@@ -30,9 +30,25 @@ Release de los artefactos con los ajustes realizados [RELEASE_1.0.3](https://git
 
 # Entrega 4
 
-En esta entrega se migra de RabbitMQ a GCP pub/sub y un modelo de publicador/subscriptor.
+En esta entrega se migra de RabbitMQ a GCP pub/sub y un modelo de publicador/subscriptor. Adicionalmente, se considera implementar autoscaling en la capa worker.
+
+## Modelo de componentes
+
+![video_drone_diagrams-components-model-v2 drawio](https://github.com/edwinsilva-miso/video-drone-back/assets/142602650/40d71085-8636-4110-813b-748ad54ebbf8)
+
+## Modelo de despliegue cloud
+
+![video_drone_diagrams-deploy-model-v2 drawio](https://github.com/edwinsilva-miso/video-drone-back/assets/142602650/adbb42cb-416d-497f-9f39-61ada21b7e38)
+
+_Más detalles que soportan las decisiones de arquitectura de los modelos presentes, en los anexos del documento de arquitectura_
+
+## Anexos
+
+Release de los artefactos con los ajustes realizados [RELEASE_1.0.4](https://github.com/edwinsilva-miso/video-drone-back/releases/tag/RELEASE_1.0.4)
 
 [Demo Entrega 4 - Sistema de Conversión Cloud - Escalabilidad en el Backend](https://youtu.be/yRaGjijHQNU)
+
+[E4-G17-Arquitectura de la aplicación.pdf](https://github.com/edwinsilva-miso/video-drone-back/files/15288781/E4-G17-Arquitectura.de.la.aplicacion.pdf)
 
 
 
